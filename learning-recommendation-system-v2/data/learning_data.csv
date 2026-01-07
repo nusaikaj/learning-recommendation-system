@@ -1,0 +1,51 @@
+course_id,title,level,description,skills,required_skills,rating
+1,Python Basics,Beginner,Learn python fundamentals,python,none,4.6
+2,Python Control Flow,Beginner,If else loops in python,python loops,python,4.5
+3,Python Functions,Beginner,Functions and modules in python,python functions,python,4.6
+4,Object Oriented Python,Intermediate,OOP concepts in python,python oop,python,4.7
+5,Advanced Python,Advanced,Decorators generators advanced python,python advanced,python,4.6
+6,Data Analysis with Pandas,Intermediate,Analyze data using pandas,python pandas,python,4.7
+7,NumPy for Data Science,Beginner,Numerical computing with numpy,python numpy,python,4.5
+8,Data Cleaning,Intermediate,Handling missing data,data cleaning pandas,python,4.6
+9,Data Visualization with Matplotlib,Beginner,Plotting graphs using matplotlib,python visualization,python,4.5
+10,Data Visualization with Seaborn,Intermediate,Advanced visualizations,seaborn visualization,python,4.6
+11,Statistics Basics,Beginner,Mean median probability,statistics,none,4.4
+12,Statistics for Data Science,Intermediate,Statistics concepts for data science,statistics inference,statistics,4.6
+13,Linear Algebra for ML,Intermediate,Matrices vectors eigenvalues,linear algebra ml,math,4.7
+14,SQL Basics,Beginner,Introduction to SQL,sql database,none,4.4
+15,Advanced SQL,Intermediate,Joins subqueries indexing,sql advanced,sql,4.6
+16,Machine Learning Intro,Beginner,Introduction to ML concepts,ml ai,python,4.7
+17,Supervised Learning,Intermediate,Regression classification models,ml supervised,ml,4.8
+18,Unsupervised Learning,Intermediate,Clustering dimensionality reduction,ml unsupervised,ml,4.7
+19,Model Evaluation,Intermediate,Accuracy precision recall,ml evaluation,ml,4.6
+20,Feature Engineering,Intermediate,Creating useful features,feature engineering ml,ml,4.7
+21,Deep Learning Basics,Advanced,Neural networks fundamentals,deep learning ai,ml,4.6
+22,Neural Networks with TensorFlow,Advanced,Build neural nets,tensorflow neural networks,ml,4.7
+23,Computer Vision Basics,Advanced,Image processing fundamentals,computer vision ai,ml,4.5
+24,NLP Fundamentals,Intermediate,Text processing basics,nlp text processing,python,4.6
+25,Text Classification,Advanced,Spam sentiment analysis,nlp classification,nlp,4.7
+26,Time Series Analysis,Intermediate,Forecasting time series,time series forecasting,statistics,4.6
+27,Recommendation Systems,Advanced,Collaborative filtering basics,recommendation systems,ml,4.8
+28,AI Foundations,Beginner,Foundations of artificial intelligence,ai concepts,none,4.3
+29,Ethics in AI,Beginner,AI bias fairness explainability,ai ethics,none,4.2
+30,Big Data Basics,Beginner,Introduction to big data,big data basics,none,4.4
+31,Apache Spark,Advanced,Distributed data processing,spark big data,big data,4.6
+32,Data Warehousing,Intermediate,ETL data warehouses,data warehouse etl,sql,4.5
+33,Power BI Basics,Beginner,Data visualization in Power BI,powerbi dashboard,none,4.4
+34,Tableau Basics,Beginner,Visual analytics with tableau,tableau visualization,none,4.4
+35,Cloud Computing Basics,Beginner,Introduction to cloud platforms,cloud computing,none,4.5
+36,AWS for Data Science,Intermediate,Using AWS services for DS,aws data science,cloud,4.6
+37,Git and GitHub,Beginner,Version control fundamentals,git github,none,4.6
+38,Linux Basics,Beginner,Command line essentials,linux command line,none,4.4
+39,APIs for Data Science,Intermediate,Using REST APIs,api data integration,python,4.5
+40,Web Scraping,Intermediate,Extracting data from websites,web scraping python,python,4.6
+41,Streamlit Basics,Beginner,Build data apps with Streamlit,streamlit python,python,4.6
+42,Flask for ML Apps,Intermediate,Deploy ML models with Flask,flask ml deployment,python,4.7
+43,MLOps Basics,Advanced,Model deployment lifecycle,mlops deployment,ml,4.6
+44,Docker Basics,Beginner,Containerization fundamentals,docker containers,none,4.5
+45,Kubernetes Intro,Advanced,Container orchestration,kubernetes devops,docker,4.4
+46,Data Ethics,Beginner,Responsible data usage,data ethics privacy,none,4.3
+47,Project Management for Tech,Beginner,Agile scrum basics,project management agile,none,4.4
+48,Interview Prep for Data Science,Intermediate,DS interview questions,data science interview,ml,4.7
+49,Resume Building for Tech,Beginner,Tech resume writing,resume tech career,none,4.5
+50,Capstone Project,Advanced,End-to-end data science project,data science project,ml,4.9
